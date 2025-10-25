@@ -17,6 +17,7 @@
     <title>AskExperts</title>
   </head>
   <body>
+    <
     <header class="header">
       <figure class="header__logo header__contents">
         <img src="assets/logo.svg" alt="Company logo" />
@@ -244,6 +245,28 @@
           }
         });
       }
+    </script>
+    <script>
+      function videNoir() {
+          const body = document.body;
+          const minNoise = 3000;
+          const maxNoise = 8000;
+          const blackBrained = 500;
+
+          const interval = Math.random() * (maxNoise - minNoise) + minNoise;
+
+          setTimeout(() => {
+            body.classList.add('vide-noir');
+
+            setTimeout(() => {
+              body.classList.remove('vide-noir');
+              videNoir();
+            }, blackBrained);
+
+          }, interval);
+        }
+
+      videNoir();
     </script>
   </body>
 </html>
