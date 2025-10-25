@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="style.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>AskExperts</title>
+  </head>
+  <body>
+    <header class="header">
+      <figure class="header__logo header__contents">
+        <img src="assets/logo.svg" alt="Company logo" />
+        <figcaption>AskExperts</figcaption>
+      </figure>
+      <nav class="header__nav header__contents" id="mainNav">
+        <ul class="nav">
+          <li class="nav__item nav__item--selected">
+            <a href="#home">Home</a>
+          </li>
+          <li class="nav__item"><a href="#services">Services</a></li>
+          <li class="nav__item"><a href="#pages">Pages</a></li>
+          <li class="nav__item"><a href="#work">Work</a></li>
+          <li class="nav__item"><a href="#about">About</a></li>
+          <li class="nav__item"><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="header__contact-btn header__contents" aria-label="Call us">
+        <img src="assets/phone.svg" alt="" />
+        <p class="header__phone">+ (888) 452 1505</p>
+      </button>
+
+      <button
+        class="header__toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
+      </button>
+    </header>
+    <main>
+      <section class="banner">
+        <img
+          class="banner__image"
+          src="assets/banner.png"
+          alt="Background with woman"
+        />
+        <div class="banner__content">
+          <span class="badge">HELLO, I AM</span>
+          <h1 class="banner__title">Adam Buschemia<br />Business Consultant</h1>
+          <p class="banner__text">
+            Get help from Alex Moore, a professional business coach with
+            advanced experience on growth and business scaling.
+          </p>
+          <button class="button button--dark">
+            <img src="assets/meeting.svg" alt="" />
+            <p>Book a meeting</p>
+          </button>
+        </div>
+      </section>
+      <div class="main-content">
+        <section class="cards">
+          <article class="card">
+            <img
+              class="card__image"
+              src="assets/card1.png"
+              alt="Finance and Restructuring"
+            />
+            <div class="card__content">
+              <h2 class="card__title">Finance & Restructuring</h2>
+              <p class="card__text">
+                Get help from Alex Moore, a professional business coach with
+                advanced experience on growth and business scaling.
+              </p>
+              <button class="button button--light">
+                <span>Our services</span>
+              </button>
+            </div>
+          </article>
+          <article class="card">
+            <img
+              class="card__image"
+              src="assets/card2.png"
+              alt="Our Approach"
+            />
+            <div class="card__content">
+              <h2 class="card__title">Our Approach</h2>
+              <p class="card__text">
+                Get help from Alex Moore, a professional business coach with
+                advanced experience on growth and business scaling.
+              </p>
+              <button class="button button--light">
+                <span>Book a meeting</span>
+              </button>
+            </div>
+          </article>
+          <article class="card">
+            <img
+              class="card__image"
+              src="assets/card3.png"
+              alt="Consultalk Result"
+            />
+            <div class="card__content card__content--light">
+              <h2 class="card__title">Consultalk Result</h2>
+              <p class="card__text">
+                Get help from Alex Moore, a professional business coach with
+                advanced experience on growth and business scaling.
+              </p>
+              <button class="button button--dark-filled">
+                <span>Explore our solution</span>
+              </button>
+            </div>
+          </article>
+        </section>
+        <section class="about">
+          <div class="about__content">
+            <span class="badge">ABOUT ME</span>
+            <h2 class="about__title">About our Consulting Agency Team</h2>
+            <p class="about__subtitle">
+              We create experiences and build products that make businesses grow
+            </p>
+            <p class="about__text">
+              Get help from Alex Moore, a professional business coach with
+              advanced experience on growth and business scaling.
+            </p>
+            <div class="about__contacts">
+              <button class="button button--minimal">
+                <img src="assets/mail.svg" alt="" />
+                <span>Buschemia@gmail.com</span>
+              </button>
+              <button class="button button--minimal">
+                <img src="assets/phone2.svg" alt="" />
+                <span>+ (888) 452 1505</span>
+              </button>
+            </div>
+            <button class="button button--dark-filled">
+              <span>Explore our solution</span>
+            </button>
+          </div>
+          <img
+            class="about__image"
+            src="assets/aboutus.png"
+            alt="Team collaboration"
+          />
+        </section>
+
+        <!-- Honestly, inserting this sector breaks my whole layout, so everything needs to be changed because of it -->
+        <!-- So that's it, it should be broken down into manageable components, as editing it in one stylesheet feels like spiralling into madness -->
+        <!-- Styling for that is present in stylesheet, but I'll leave it commented -->
+
+        <!-- <section class="services">
+          <p class="badge" style="background-color: #4eaf4e; color: white">SERVICES</p>
+          <h1 class="services__title">Get Control Over Your Business I take your finance to next level</h1>
+          <div class="services__carousel">
+              <div class="carousel__arrow carousel__arrow--left">
+                  <div class="carousel__arrow-circle carousel__arrow-circle--blur">
+                      <img src="assets/arrow-left.svg" alt="Left arrow icon" class="carousel__arrow-icon" onclick="prevSlide()">
+                  </div>
+              </div>
+              <div class="carousel__cards">
+                  <div class="carousel__card">
+                      <img src="assets/c1.png"></img>
+                      <h2 class="carousel__card-title">Audit & Evaluation</h2>
+                      <p class="carousel__card-desc">
+                          Get help from Alex Moore, a professional business coach with advanced experience on growth and business scaling.
+                      </p>
+                      <button class="carousel__card-btn">Learn More</button>
+                  </div>
+                  <div class="carousel__card">
+                      <img src="assets/c2.png"></img>
+                      <h2 class="carousel__card-title">Audit & Evaluation</h2>
+                      <p class="carousel__card-desc">
+                          Get help from Alex Moore, a professional business coach with advanced experience on growth and business scaling.
+                      </p>
+                      <button class="carousel__card-btn">Learn More</button>
+                  </div>
+                  <div class="carousel__card">
+                      <img src="assets/c3.png"></img>
+                      <h2 class="carousel__card-title">Audit & Evaluation</h2>
+                      <p class="carousel__card-desc">
+                          Get help from Alex Moore, a professional business coach with advanced experience on growth and business scaling.
+                      </p>
+                      <button class="carousel__card-btn">Learn More</button>
+                  </div>
+                  <div class="carousel__card carousel__card--4">
+                      <img src="assets/c4.png"></img>
+                      <h2 class="carousel__card-title">Audit & Evaluation</h2>
+                      <p class="carousel__card-desc">
+                          Get help from Alex Moore, a professional business coach with advanced experience on growth and business scaling.
+                      </p>
+                      <button class="carousel__card-btn">Learn More</button>
+                  </div>
+              </div>
+              <div class="carousel__arrow carousel__arrow--right">
+                  <div class="carousel__arrow-circle carousel__arrow-circle--blur">
+                      <img src="assets/arrow-right.svg" alt="Right arrow icon" class="carousel__arrow-icon carousel__arrow-icon--black" onclick="nextSlide()">
+                  </div>
+              </div>
+          </div>
+        </section> -->
+      </div>
+    </main>
+
+    <script>
+      const menuToggle = document.getElementById("menuToggle");
+      const mainNav = document.getElementById("mainNav");
+      const navItems = document.querySelectorAll(".nav__item a");
+
+      if (menuToggle) {
+        menuToggle.addEventListener("click", function () {
+          const isExpanded = this.getAttribute("aria-expanded") === "true";
+          this.setAttribute("aria-expanded", !isExpanded);
+          mainNav.classList.toggle("header__nav--open");
+
+          document.body.style.overflow = isExpanded ? "" : "hidden";
+        });
+
+        navItems.forEach(item => {
+          item.addEventListener("click", () => {
+            menuToggle.setAttribute("aria-expanded", "false");
+            mainNav.classList.remove("header__nav--open");
+            document.body.style.overflow = "";
+          });
+        });
+
+        mainNav.addEventListener("click", (e) => {
+          if (e.target === mainNav) {
+            menuToggle.setAttribute("aria-expanded", "false");
+            mainNav.classList.remove("header__nav--open");
+            document.body.style.overflow = "";
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
